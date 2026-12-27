@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrickStep Support — LDraw, LDR, MPD &amp; Studio Models</title>
+  <meta name="description" content="BrickStep support for LDraw .ldr, LDR, MPD, MOC, and BrickLink Studio .io files: supported formats, library setup, gestures, limits, and contact.">
+  <link rel="canonical" href="https://www.4ccd.com/apps/brickstep/support.html">
+  <link rel="icon" type="image/png" href="assets/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="robots" content="index, follow">
+  <meta name="apple-itunes-app" content="app-id=6837612015">
+  <meta name="theme-color" content="#0c1117">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BrickStep">
+  <meta property="og:title" content="BrickStep Support — LDraw, LDR, MPD &amp; Studio Models">
+  <meta property="og:description" content="Supported LDraw, LDR, MPD, MOC, and Studio files, LDraw library setup, gestures, model guidance, and compatibility help for BrickStep.">
+  <meta property="og:url" content="https://www.4ccd.com/apps/brickstep/support.html">
+  <meta property="og:image" content="https://www.4ccd.com/apps/brickstep/assets/brickstep-social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BrickStep Support — LDraw, LDR, MPD &amp; Studio Models">
+  <meta name="twitter:description" content="Supported LDraw, LDR, MPD, MOC, and Studio files, LDraw library setup, gestures, model guidance, and compatibility help for BrickStep.">
+  <meta name="twitter:image" content="https://www.4ccd.com/apps/brickstep/assets/brickstep-social-preview.jpg">
+  <style>
+    :root { color-scheme: dark; --bg: #0c1117; --panel: #17202b; --text: #edf2f7; --muted: #a8b3c2; --accent: #f4b849; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(760px, calc(100% - 40px)); margin: 48px auto; padding: 40px; background: var(--panel); border-radius: 22px; }
+    h1, h2 { line-height: 1.2; }
+    h1 { margin-top: 0; }
+    h2 { margin-top: 2em; color: var(--accent); }
+    .muted { color: var(--muted); }
+    a { color: var(--accent); }
+    code { color: var(--accent); }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 12px 18px; margin: 0 0 22px; font-size: 14px; }
+    .site-nav a { text-decoration: none; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 8px; }
+    .button {
+      display: inline-block;
+      padding: 9px 14px;
+      border: 1px solid var(--border, #2b3a4b);
+      border-radius: 10px;
+      background: var(--accent);
+      color: #15100a;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .button.secondary { background: transparent; color: var(--text); }
+    details { margin: 12px 0; padding: 14px 16px; background: #1e2a38; border: 1px solid #2b3a4b; border-radius: 12px; }
+    summary { cursor: pointer; color: var(--text); font-weight: 650; }
+    details p { margin: 12px 0 0; }
+    @media (max-width: 600px) { main { margin: 0; width: 100%; min-height: 100vh; border-radius: 0; padding: 28px 22px; } }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which model files can BrickStep open?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "BrickStep opens local LDraw .ldr models, multi-part .mpd models, MOC files, and BrickLink Studio .io projects from Files or another document provider."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the current device requirements?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The current BrickStep release requires iOS or iPadOS 18.0 or later and supports iPhone and iPad. The interface is available in English, French, German, Spanish, Simplified Chinese, Traditional Chinese, and Japanese."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does BrickStep render BrickLink Studio instruction page layouts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "BrickStep uses Studio model.ins pages for step order and per-step camera views, and shows a parts callout for the current step. Custom page layouts, image callouts, and custom instruction graphics are not reproduced."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does BrickStep require an account or network connection?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "BrickStep does not require an account or login. Model parsing and view preparation occur locally on the device. A network connection is only needed for the optional LDraw.org links or an App Store purchase."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I connect an external LDraw library?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Open Settings & Help, download complete.zip from library.ldraw.org, unzip it in Files, then tap Choose LDraw Folder and select the ldraw folder containing parts and p. Access is limited to the folder selected by the user."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does BrickStep cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "BrickStep is free to download and includes 10 model imports. A one-time $4.99 BrickStep Pro purchase removes the import limit. There is no subscription. Models already imported remain available without upgrading."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I find models to open?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The LDraw Official Model Repository at omr.ldraw.org hosts free community recreations of LEGO sets as .mpd files, many with building steps. Open Settings & Help, tap Browse OMR Models, download a model, then tap Open a Downloaded Model."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main>
+    <nav class="site-nav" aria-label="BrickStep pages">
+      <a href="../brickstep.html">BrickStep Home</a>
+      <a href="../brickstep.html">Viewer Guides</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://www.youtube.com/@BrickStep">YouTube</a>
+      <a href="https://apps.apple.com/us/app/brickstep/id6837612015">U.S. App Store</a>
+    </nav>
+    <h1>BrickStep Support</h1>
+    <p class="muted">Help for BrickStep</p>
+    <p>Current requirements: iOS or iPadOS 18.0 or later on iPhone or iPad. Availability varies by country and region. The interface is available in English, French, German, Spanish, Simplified Chinese, Traditional Chinese, and Japanese.</p>
+    <nav class="actions" aria-label="Support actions">
+      <a class="button" href="https://apps.apple.com/us/app/brickstep/id6837612015">View on the U.S. App Store</a>
+      <a class="button secondary" href="https://www.youtube.com/shorts/UNNlC1eFwHs">Watch the demo</a>
+    </nav>
+    <h2>Supported Files</h2>
+    <p>BrickStep opens local LDraw <code>.ldr</code> models, multi-part <code>.mpd</code> models, MOC files, and BrickLink Studio <code>.io</code> projects. Tap <strong>Open Model</strong> and choose a file from Files or another document provider.</p>
+    <h2>Pricing and Imports</h2>
+    <p>BrickStep is free to download and includes <strong>10 model imports</strong>. A one-time <strong>$4.99 BrickStep Pro</strong> purchase removes the import limit. There is no subscription.</p>
+    <p>Only unique, successfully imported models use an import. Re-opening a model you already imported, cancelling an import, and files that fail to load do not use an import.</p>
+    <p>Models you already imported stay available without upgrading. Use <strong>Restore Purchases</strong> in Settings &amp; Help or on the Pro screen to restore a previous purchase.</p>
+    <h2>Frequently Asked Questions</h2>
+    <details>
+      <summary>Can I open more than one model?</summary>
+      <p>Yes. Use <strong>Open Model</strong> to choose another local file. Recent model bookmarks remain available on the device.</p>
+    </details>
+    <details>
+      <summary>Do I need to upload my model?</summary>
+      <p>No. BrickStep processes the selected file locally on the device. No account or developer-operated cloud service is required. A network connection is only needed for the optional LDraw.org links or an App Store purchase.</p>
+    </details>
+    <details>
+      <summary>Why does my Studio file not look exactly like a Studio instruction page?</summary>
+      <p>BrickStep is a 3D viewer, not a page-layout renderer. It uses Studio <code>model.ins</code> pages for step order and per-step camera views, and shows a parts callout for the current step. Custom page layouts, image callouts, and custom instruction graphics are not reproduced.</p>
+    </details>
+    <details>
+      <summary>Where can I download models?</summary>
+      <p>The LDraw Official Model Repository at <a href="https://omr.ldraw.org/">omr.ldraw.org</a> hosts free community recreations of LEGO sets in <code>.mpd</code> format, many with building steps. In BrickStep, open <strong>Settings &amp; Help</strong>, tap <strong>Browse OMR Models</strong>, download a model, then tap <strong>Open a Downloaded Model</strong>. These are community models, not official LEGO instructions.</p>
+    </details>
+    <details>
+      <summary>How do I export a parts list?</summary>
+      <p>Open the BOM tab, choose the complete model or current step, search for a part or color if needed, and use the export control to save a CSV file.</p>
+    </details>
+    <details>
+      <summary>What should I include in a compatibility report?</summary>
+      <p>Include the file extension, approximate part and step counts, device model, OS version, and the error message. Do not share a private model file unless you are comfortable doing so.</p>
+    </details>
+    <h2>Detailed Geometry</h2>
+    <p>For complete part geometry, open <strong>Settings &amp; Help</strong>, tap <strong>Download LDraw Library</strong>, unzip <code>complete.zip</code> in Files, then tap <strong>Choose LDraw Folder</strong> and select the <code>ldraw</code> folder containing <code>parts</code> and <code>p</code>. Access is limited to the folder selected by the user.</p>
+    <p>The download is about 140 MB and the unzipped library is about 530 MB. Studio <code>.io</code> files often include the parts they use; <code>.ldr</code> and <code>.mpd</code> files benefit most from the external library.</p>
+    <h2>Gestures</h2>
+    <p>Drag with one finger to orbit, pinch to zoom, and drag with two fingers to pan. Double-tap the viewport to reset the camera.</p>
+    <h2>Large Models</h2>
+    <p>BrickStep uses local resource safeguards for large files. If a model exceeds a limit, the app shows an error instead of continuing indefinitely. Very large historical geometry may use simplified display geometry.</p>
+    <h2>Studio Content</h2>
+    <p>BrickStep reads Studio <code>model.ins</code> pages for step order and camera views, and shows a parts callout for the current step. Custom page layouts, image callouts, and custom instruction graphics are not reproduced.</p>
+    <h2>Settings &amp; Help</h2>
+    <p>The gear button opens setup guidance for the LDraw parts library and LDraw OMR, plus Pro status, step-view toggles, privacy, support, and rating links.</p>
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:13911100061@163.com">13911100061@163.com</a></p>
+    <p class="muted">BrickStep is independent and is not affiliated with or endorsed by the LEGO Group, BrickLink, or the LDraw organization.</p>
+  </main>
+</body>
+</html>
