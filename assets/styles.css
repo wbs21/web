@@ -479,7 +479,7 @@ a {
 
 .hero-index-inner {
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-columns: repeat(8, minmax(0, 1fr));
 }
 
 .hero-index-link {
@@ -675,6 +675,10 @@ a {
 
 .stage-torventalk {
   background: #dcebe7;
+}
+
+.stage-torvensports {
+  background: #e7ead9;
 }
 
 .phone-mini {
@@ -1006,6 +1010,12 @@ a {
   --app-accent: #67d2bd;
   --app-wash: #dcebe7;
   --product-bg: #10201d;
+}
+
+.product-torvensports {
+  --app-accent: #f2a13a;
+  --app-wash: #e7ead9;
+  --product-bg: #102b22;
 }
 
 .product-hero {
@@ -1573,6 +1583,22 @@ a {
     height: 570px;
     transform: scale(0.9);
     transform-origin: center;
+  }
+
+  .hero-index-inner {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .hero-index-link:nth-child(n + 5) {
+    border-top: 1px solid var(--line-dark);
+  }
+
+  .hero-index-link:nth-child(4n + 1) {
+    border-left: 1px solid var(--line-dark);
+  }
+
+  .hero-index-link:nth-child(4n) {
+    border-right: 1px solid var(--line-dark);
   }
 
   .app-grid {

@@ -11,14 +11,14 @@ Static GitHub Pages site for Torven Studio:
 ## Pages
 
 - `index.html` - studio homepage and app directory
-- `apps/*.html` - seven product landing pages, including Torven Talk as coming soon
+- `apps/*.html` - eight product landing pages, including Torven Talk and Torven Sports as coming soon
 - `apps/*/*.html` - app-specific support, privacy and linked reference pages hosted on `www.4ccd.com`
 - `support.html` - unified support contact and help links
 - `privacy.html` - privacy notice for the website
 - `robots.txt` and `sitemap.xml` - crawler discovery files
 - `CNAME` - GitHub Pages custom domain configuration
 
-Torven Talk does not have an App Store URL yet. Its coming-soon placeholders should be replaced after the listing becomes public.
+Torven Talk and Torven Sports do not have public App Store URLs yet. Their coming-soon placeholders should be replaced after each listing becomes public.
 
 ## Local preview
 
