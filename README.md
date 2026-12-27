@@ -12,6 +12,7 @@ Static GitHub Pages site for Torven Studio:
 
 - `index.html` - studio homepage and app directory
 - `apps/*.html` - seven product landing pages, including Torven Talk as coming soon
+- `apps/torventalk/*.html` - dedicated support and privacy pages for Torven Talk
 - `support.html` - unified support contact and help links
 - `privacy.html` - privacy notice for the website
 - `robots.txt` and `sitemap.xml` - crawler discovery files
