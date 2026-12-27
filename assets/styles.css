@@ -373,6 +373,12 @@ a {
   background: rgba(13, 17, 13, 0.05);
 }
 
+.btn-static,
+.btn-static:hover {
+  cursor: default;
+  transform: none;
+}
+
 .hero-stage {
   position: relative;
   z-index: 2;
@@ -473,7 +479,7 @@ a {
 
 .hero-index-inner {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
 }
 
 .hero-index-link {
@@ -665,6 +671,10 @@ a {
 
 .stage-flareins {
   background: #e8e0ed;
+}
+
+.stage-torventalk {
+  background: #dcebe7;
 }
 
 .phone-mini {
@@ -990,6 +1000,12 @@ a {
   --app-accent: #f18ba6;
   --app-wash: #e9e1ee;
   --product-bg: #16121e;
+}
+
+.product-torventalk {
+  --app-accent: #67d2bd;
+  --app-wash: #dcebe7;
+  --product-bg: #10201d;
 }
 
 .product-hero {
